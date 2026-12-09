@@ -2,9 +2,16 @@
 <html lang="pl">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Własne fiszki, tryby nauki i postępy.">
 <style>body{margin:0}[hidden]{display:none!important}</style>
-<title>Fiszkownik</title>
+<title>Fiszkownik – darmowe fiszki online do nauki słówek</title>
+<meta name="description" content="Fiszkownik to darmowe fiszki online: dodawaj własne fiszki ręcznie lub z pliku, ucz się słówek w pięciu trybach i śledź postępy. Bez rejestracji i bez konta.">
+<meta name="keywords" content="fiszki, darmowe fiszki, fiszki online, fiszki do nauki, fiszki do nauki angielskiego, nauka słówek, fiszki bez rejestracji, własne fiszki, Fiszkownik">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://fiszkownik.pl/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f3efe6'/%3E%3Cg font-family='Arial Black,Arial,Helvetica,sans-serif' font-weight='900' fill='%23111' text-anchor='middle'%3E%3Ctext x='32' y='28' font-size='22' textLength='58' lengthAdjust='spacingAndGlyphs'%3EFISZKO%3C/text%3E%3Cg transform='rotate(-2 32 46)'%3E%3Crect x='7' y='32' width='51' height='25' fill='%23ff5a1f'/%3E%3Ctext x='32.5' y='54' font-size='22' textLength='44' lengthAdjust='spacingAndGlyphs'%3EWNIK%3C/text%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#f3efe6">
+<meta property="og:type" content="website"><meta property="og:locale" content="pl_PL"><meta property="og:site_name" content="Fiszkownik"><meta property="og:url" content="https://fiszkownik.pl/"><meta property="og:title" content="Fiszkownik – darmowe fiszki online do nauki słówek"><meta property="og:description" content="Fiszkownik to darmowe fiszki online: dodawaj własne fiszki ręcznie lub z pliku, ucz się słówek w pięciu trybach i śledź postępy. Bez rejestracji i bez konta.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Fiszkownik","url":"https://fiszkownik.pl/","description":"Fiszkownik to darmowe fiszki online: dodawaj własne fiszki ręcznie lub z pliku, ucz się słówek w pięciu trybach i śledź postępy. Bez rejestracji i bez konta.","applicationCategory":"EducationalApplication","operatingSystem":"Any","inLanguage":"pl","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"PLN"}}</script>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <style>
@@ -575,7 +582,7 @@ function drawLearn(){
   }else if(!r)box.append(typing("Twoja odpowiedź",answer),button("Nie wiem",()=>answer("")));
   if(r){
     const go=button("Dalej",()=>next(r.ok),"primary");
-    box.append(el("strong",{textContent:r.ok?"Siedzi.":"Poprawna odpowiedź: "+ans(c)}),go);
+    box.append(el("strong",{textContent:r.ok?"Dobrze.":"Poprawna odpowiedź: "+ans(c)}),go);
     if(!r.ok&&it.step&&r.value)box.append(button("Uznaj moją odpowiedź",()=>next(true)));
   }
   s.append(el("p",{className:"muted",textContent:`Opanowane: ${S.done} z ${S.total}`}),box);
